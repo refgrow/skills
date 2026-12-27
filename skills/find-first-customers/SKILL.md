@@ -43,6 +43,8 @@ Where to look, best first:
 - **GitHub discussions and issues**, for developer tools. Search with a date, for example `<phrase> created:>2026-01-01`.
 - **Stack Exchange sites, Indie Hackers and product forums** of the tools your buyer already uses.
 
+About 25 searches and page reads are enough for one list, two thirds of them for people and one third for places.
+
 Ordinary web search mostly returns vendor blogs and old threads. Use it to find the forums, then search inside them.
 
 Prefer posts from the last 30 days. Drop anything older than six months.
@@ -53,7 +55,7 @@ A search snippet is not proof. Open the page and keep it only if all of this is 
 
 - the author has the problem themselves
 - the post invites answers. A to-do in a team's own issue tracker does not, and promoting a product there is spam
-- something shows they would pay: they already pay for a tool, name a budget, or the problem costs them money
+- something shows they would pay: they already pay for a tool, name a budget, or the problem costs them money or hours. For a product that costs a few dollars, a clear need is enough
 - the thread is open for replies, not locked, archived or deleted
 - the product solves what they ask, including the limits you wrote down
 - nobody has already given them a good answer they accepted
@@ -67,10 +69,11 @@ If you cannot open a page, say so and do not list it.
 Find up to three:
 
 - independent pages that compare the user's competitors and miss this product. A list that earns from links or sells some spots still counts if it also adds products for free. Say which it is
+- public lists that accept additions, such as "awesome" lists and link pages on GitHub. Look at what was added lately and follow their format
 - newsletters, channels and blogs whose readers buy this kind of product
 - communities with a day or thread where showing a product is allowed
 
-Read the rules of a community before you suggest it. Drop a page when the only way in is to pay.
+Read the rules of a community before you suggest it. Drop a page when the only way in is to pay. If you cannot tell, say so.
 
 ## 5. Write the drafts
 
@@ -87,9 +90,11 @@ For a page or a creator, up to 100 words:
 - What you propose. A correction, a free account to try, a share of each sale.
 - The last line tells them how to say no. For example "Not interested? Reply no and I won't write again."
 
+Some communities forbid generated or AI-edited text, Hacker News among them. There, give the user the facts to cover and let them write it.
+
 ## 6. Show the list
 
-Five entries or fewer. If only one is good, show one and say so. Never fill the list with weak ones. For each one:
+Five entries or fewer. If only one is good, show one and say so. Never fill the list with weak ones. If nobody is asking, say that first and show only the places. For each one:
 
 - the link and the date
 - the exact words that show the need, or the fact that shows the audience
