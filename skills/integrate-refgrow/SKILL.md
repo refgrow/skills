@@ -30,7 +30,7 @@ Call the Refgrow MCP tools `get_setup_status` (the path to a first partner sale,
 
 If the Refgrow tools are missing, there are two ways to add them. Then restart the agent, because most agents load a new server only in a new session.
 
-- The owner runs `npx refgrow init` in this project. It signs in through the browser, shows each change before writing it, adds the script and the widget, and connects Claude Code, Cursor and Codex.
+- The owner runs `npx refgrow@2.40.0 init` in this project. The version is pinned on purpose, check https://www.npmjs.com/package/refgrow before you use a newer one. It signs in through the browser, shows each change before writing it, adds the script and the widget, and connects Claude Code, Cursor and Codex.
 - Or the owner adds the server `https://refgrow.com/mcp` to the agent and signs in. Claude Code: `claude mcp add --transport http --scope user refgrow https://refgrow.com/mcp`, then `claude mcp login refgrow`. Codex: `codex mcp add refgrow --url https://refgrow.com/mcp`. Others: https://refgrow.com/docs/mcp-server.
 
 A Refgrow account is needed. The owner creates it at https://refgrow.com/register. Refgrow is a paid service. The installation works before a plan, partner and sales data need a plan or a trial, see https://refgrow.com/pricing.
@@ -105,6 +105,16 @@ Then attach it in the field Refgrow's webhook reads. Only add the field when a c
 
 The referral code is only an attribution label. Never let it change prices, unlock discounts or skip validation.
 
+## Ask before you share user emails
+
+Sections 4 and 5 send personal data to Refgrow: the email of people who sign up, the email of signed-in users on the page with the widget, and the partner code they are linked to. Tell the owner this in plain words and wait for a yes before you write that code.
+
+- Keep the app's consent rules. If tracking waits for consent there, the script and these calls wait too.
+- Send the email only. No names, passwords or other profile fields.
+- Remind the owner to mention Refgrow in the app's privacy notice. The owner is the data controller and Refgrow is the processor, see https://refgrow.com/privacy.
+
+If the owner says no, skip both sections. The code at checkout (section 3) still credits sales. The payment provider's own events also contain the buyer's email, so say that too.
+
 ## 4. Record signups (recommended)
 
 Right after a successful signup, in the browser:
@@ -123,7 +133,7 @@ The widget is where the app's own users find their referral link. Call `get_snip
 - pass the signed-in user's email as `data-project-email` (the snippet's `email` prop), taken from the app's own auth, so users skip the partner login;
 - load `page.js` once; it notices a widget mounted after client-side navigation.
 
-If `npx refgrow init` already added the component, only wire the email. `get_setup_status` marks the widget done after it first loads on the user's site.
+If `refgrow init` already added the component, only wire the email. `get_setup_status` marks the widget done after it first loads on the user's site.
 
 ## 6. Connect the payment provider (the user does this)
 
@@ -172,6 +182,7 @@ Checklist:
 - [ ] Tracking script on every public page
 - [ ] Referral code reaches every checkout path
 - [ ] Signup call added (if the app has signups)
+- [ ] The owner agreed to share user emails with Refgrow, or sections 4 and 5 were skipped
 - [ ] Referral widget on a signed-in page, with the user's email
 - [ ] Provider connected by the user
 - [ ] Dry run returned `attributed`, or the reason it could not run is reported

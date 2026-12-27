@@ -1,6 +1,6 @@
 {
   "name": "refgrow-skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Four skills to find your first customers, check that referred sales are credited, add Refgrow to your app and run a partner program. Text only: no scripts, hooks or MCP server.",
   "author": {
     "name": "Refgrow",
@@ -9,5 +9,12 @@
   "homepage": "https://refgrow.com",
   "repository": "https://github.com/refgrow/skills",
   "license": "MIT",
-  "keywords": ["first-customers", "affiliate-marketing", "referral-program", "partner-program", "attribution", "saas"]
+  "keywords": [
+    "first-customers",
+    "affiliate-marketing",
+    "referral-program",
+    "partner-program",
+    "attribution",
+    "saas"
+  ]
 }
