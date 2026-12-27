@@ -25,6 +25,8 @@ If the Refgrow tools are already there, go to step 2. Otherwise the owner adds t
 
 Most agents load a new server only in a new session. An agent that cannot use MCP can use the [command line](https://refgrow.com/docs/cli) instead.
 
+Refgrow is a paid service. Partners, sales, searches and invitations need a plan or a trial, see https://refgrow.com/pricing. If a tool says a plan is needed, tell the owner and stop there.
+
 Never print a key, send it to a chat or commit it.
 
 ## 2. Look before you act

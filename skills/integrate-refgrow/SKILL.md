@@ -33,7 +33,7 @@ If the Refgrow tools are missing, there are two ways to add them. Then restart t
 - The owner runs `npx refgrow init` in this project. It signs in through the browser, shows each change before writing it, adds the script and the widget, and connects Claude Code, Cursor and Codex.
 - Or the owner adds the server `https://refgrow.com/mcp` to the agent and signs in. Claude Code: `claude mcp add --transport http --scope user refgrow https://refgrow.com/mcp`, then `claude mcp login refgrow`. Codex: `codex mcp add refgrow --url https://refgrow.com/mcp`. Others: https://refgrow.com/docs/mcp-server.
 
-A Refgrow account is needed. The owner creates it at https://refgrow.com/register.
+A Refgrow account is needed. The owner creates it at https://refgrow.com/register. Refgrow is a paid service. The installation works before a plan, partner and sales data need a plan or a trial, see https://refgrow.com/pricing.
 
 ## 1. Look at the codebase before changing anything
 
