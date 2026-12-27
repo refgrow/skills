@@ -1,0 +1,12 @@
+{
+  "name": "refgrow",
+  "version": "1.0.0",
+  "description": "Find your first customers, check affiliate tracking and run a partner program with Refgrow.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "refgrow": {
+      "type": "http",
+      "url": "https://refgrow.com/mcp"
+    }
+  }
+}
